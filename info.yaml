@@ -2,7 +2,7 @@
 # Tiny Tapeout project information
 project:
   title: "Configurable Multi-Mode PWM Generator"
-  author: "Vijay U, Shreyas, Pradeep A, Tyagraj B Rathod Dr.Shylashree N"
+  author: "Vijay U, Pradeep A, Tyagraj B, Shreyas, Dr. Shylashree N, RV College of Engineering"
   discord: ""
   description: "Three-channel programmable PWM generator with frequency, duty cycle, phase shift, complementary outputs and dead-time control."
   language: "Verilog"
